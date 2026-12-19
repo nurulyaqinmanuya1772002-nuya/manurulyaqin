@@ -1,0 +1,6 @@
+{
+  "name": "ArsipBerkas - Portal Berkas Google Apps Script",
+  "description": "Aplikasi pengumpulan dan verifikasi berkas pendaftaran berbasis Google Apps Script (Code.gs & Index.html) yang terhubung dengan Google Sheets dan Google Drive, lengkap dengan simulasi interaktif dan generator kode siap deploy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
